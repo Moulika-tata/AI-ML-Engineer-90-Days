@@ -62,6 +62,10 @@ AI-ML-Engineer-90-Days/
 │   ├── Day_03_Fractions_and_Decimals.ipynb
 │   └── README.md
 │
+├── Day-04/
+│   ├── Day_04_For_Loops.ipynb
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -128,6 +132,41 @@ AI-ML-Engineer-90-Days/
 | **Fractions & Decimals total** | **30/30 (100%)** |
 
 **Day 3 achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of **100%**.
+
+### ✅ Day 4 — Python For Loops
+
+**Python — For Loops**
+- Introduction to `for` loops
+- Understanding the `range()` function
+- Using start, stop, and step parameters in `range()`
+- Understanding loop counters
+- Iterating through a sequence of numbers
+- Performing mathematical calculations using loops
+
+**Practical Coding Programs**
+1. Print numbers from 1 to n.
+2. Calculate the sum of numbers from 1 to n.
+3. Generate a multiplication table.
+4. Print even numbers within a given range.
+5. Print odd numbers within a given range.
+6. Calculate the squares of numbers.
+
+**Communication Practice**
+- Explained the difference between `range(1, 10)` and `range(1, 11)`.
+- Understood why the stop value in `range()` is excluded.
+
+#### 📊 Day 4 Assessment Results
+
+| Assessment | Score |
+|---|---:|
+| Python for-loop tracing test | 10/10 (100%) |
+| **Final Accuracy** | **100%** |
+
+**Day 4 achievement:** Successfully completed all six practical coding exercises and the 10-question loop-tracing assessment with a final score of **10/10 (100%)**.
+
+**Key Learning Outcome:** Developed a better understanding of Python `for` loops, number sequences, loop counters, accumulators, and mathematical operations using loops.
+
+**Notebook:** `Day_04_For_Loops.ipynb`
 
 ---
 
