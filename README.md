@@ -64,6 +64,7 @@ AI-ML-Engineer-90-Days/
 │
 ├── Day-04/
 │   ├── Day_04_For_Loops.ipynb
+│   ├── Day_4_Pandas_Basics.ipynb
 │   └── README.md
 │
 └── README.md
@@ -75,7 +76,7 @@ AI-ML-Engineer-90-Days/
 
 ### ✅ Day 1 — Foundations
 
-**Topics covered:**
+**Topics Covered:**
 - Introduction to Artificial Intelligence and Machine Learning
 - Python basics and programming logic
 - Object-Oriented Programming foundations
@@ -85,7 +86,7 @@ AI-ML-Engineer-90-Days/
 
 ### ✅ Day 2 — Python, NumPy, OOP and Aptitude
 
-**Topics covered:**
+**Topics Covered:**
 - Python operators
 - NumPy fundamentals
 - OOP encapsulation
@@ -131,16 +132,16 @@ AI-ML-Engineer-90-Days/
 | Fractions & Decimals MCQ test | 10/10 |
 | **Fractions & Decimals total** | **30/30 (100%)** |
 
-**Day 3 achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of **100%**.
+**Day 3 Achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of **100%**.
 
-### ✅ Day 4 — Python For Loops
+### ✅ Day 4 — Python For Loops and Pandas Basics
 
 **Python — For Loops**
 - Introduction to `for` loops
 - Understanding the `range()` function
-- Using start, stop, and step parameters in `range()`
+- Using start, stop, and step parameters
 - Understanding loop counters
-- Iterating through a sequence of numbers
+- Iterating through sequences
 - Performing mathematical calculations using loops
 
 **Practical Coding Programs**
@@ -149,24 +150,37 @@ AI-ML-Engineer-90-Days/
 3. Generate a multiplication table.
 4. Print even numbers within a given range.
 5. Print odd numbers within a given range.
-6. Calculate the squares of numbers.
+6. Calculate squares of numbers.
 
-**Communication Practice**
-- Explained the difference between `range(1, 10)` and `range(1, 11)`.
-- Understood why the stop value in `range()` is excluded.
+**AI/ML — Pandas Basics**
+- Introduction to Pandas
+- Creating Series and DataFrames
+- Reading and writing CSV files
+- Exploring datasets using `head()`, `tail()`, `info()`, and `describe()`
+- Understanding dataset shape, columns, and data types
+- Selecting individual and multiple columns
+- Filtering rows using single and multiple conditions
+- Sorting data using `sort_values()`
+
+**Practical Data Analysis**
+- Created a student dataset using a Python dictionary.
+- Converted the dataset into a Pandas DataFrame.
+- Saved and loaded CSV files.
+- Selected columns and filtered student records.
+- Sorted student marks in ascending and descending order.
 
 #### 📊 Day 4 Assessment Results
 
 | Assessment | Score |
 |---|---:|
 | Python for-loop tracing test | 10/10 (100%) |
-| **Final Accuracy** | **100%** |
+| Pandas Basics assessment | 9/10 (90%) |
 
-**Day 4 achievement:** Successfully completed all six practical coding exercises and the 10-question loop-tracing assessment with a final score of **10/10 (100%)**.
+**Day 4 Achievement:** Practiced Python `for` loops and learned fundamental Pandas operations for creating, exploring, filtering, and sorting structured datasets.
 
-**Key Learning Outcome:** Developed a better understanding of Python `for` loops, number sequences, loop counters, accumulators, and mathematical operations using loops.
-
-**Notebook:** `Day_04_For_Loops.ipynb`
+**Day 4 Notebooks:**
+- `Day_04_For_Loops.ipynb`
+- `Day_4_Pandas_Basics.ipynb`
 
 ---
 
