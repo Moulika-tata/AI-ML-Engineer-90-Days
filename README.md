@@ -6,6 +6,8 @@ This repository documents my daily learning, coding practice, aptitude preparati
 
 My goal is to strengthen my programming fundamentals, understand core AI/ML concepts, solve problems consistently, and build practical AI applications.
 
+---
+
 ## 🎯 Learning Objectives
 
 - Strengthen Python programming and Object-Oriented Programming (OOP).
@@ -64,6 +66,7 @@ AI-ML-Engineer-90-Days/
 │
 ├── Day-04/
 │   ├── Day_04_For_Loops.ipynb
+│   ├── Day_04_oops.ipynb
 │   ├── Day_4_Pandas_Basics.ipynb
 │   └── README.md
 │
@@ -77,49 +80,49 @@ AI-ML-Engineer-90-Days/
 ### ✅ Day 1 — Foundations
 
 **Topics Covered:**
-- Introduction to Artificial Intelligence and Machine Learning
-- Python basics and programming logic
-- Object-Oriented Programming foundations
-- Number system and aptitude
+- Introduction to Artificial Intelligence and Machine Learning.
+- Python basics and programming logic.
+- Object-Oriented Programming foundations.
+- Number system and aptitude.
 
 **Focus:** Building a strong foundation in programming and understanding AI/ML concepts.
 
 ### ✅ Day 2 — Python, NumPy, OOP and Aptitude
 
 **Topics Covered:**
-- Python operators
-- NumPy fundamentals
-- OOP encapsulation
-- HCF and LCM aptitude problems
+- Python operators.
+- NumPy fundamentals.
+- OOP encapsulation.
+- HCF and LCM aptitude problems.
 
 **Focus:** Understanding Python operations, numerical computing, encapsulation, and basic aptitude techniques.
 
 ### ✅ Day 3 — Python, NumPy, OOP Inheritance and Aptitude
 
 **Python — Control Flow**
-- `if`, `elif`, `else`, nested conditions, and Boolean logic
-- Even/odd, positive/negative, largest of three, grade calculator, leap year, and voting eligibility
-- `for`, `while`, `range()`, `break`, and `continue`
+- `if`, `elif`, `else`, nested conditions, and Boolean logic.
+- Even/odd, positive/negative, largest of three, grade calculator, leap year, and voting eligibility.
+- `for`, `while`, `range()`, `break`, and `continue`.
 
 **NumPy — Numerical Computing**
-- Broadcasting and vectorized operations
-- Aggregation functions
-- Understanding `axis=0` and `axis=1`
-- Array slicing and Boolean filtering
-- Random data generation and reshaping
+- Broadcasting and vectorized operations.
+- Aggregation functions.
+- Understanding `axis=0` and `axis=1`.
+- Array slicing and Boolean filtering.
+- Random data generation and reshaping.
 
 **OOP — Inheritance**
-- Parent and child classes
-- Method reuse and inheritance
-- Practice examples using `Animal`, `Dog`, `Cat`, `Employee`, and `Developer`
+- Parent and child classes.
+- Method reuse and inheritance.
+- Practice examples using `Animal`, `Dog`, `Cat`, `Employee`, and `Developer`.
 
 **Aptitude — Fractions and Decimals**
-- Proper, improper, and mixed fractions
-- Simplifying fractions using HCF
-- Addition, subtraction, multiplication, and division of fractions
-- Converting fractions to decimals and decimals to fractions
-- Recurring decimals
-- Solving aptitude questions involving fractions and decimals
+- Proper, improper, and mixed fractions.
+- Simplifying fractions using HCF.
+- Addition, subtraction, multiplication, and division of fractions.
+- Converting fractions to decimals and decimals to fractions.
+- Recurring decimals.
+- Solving aptitude questions involving fractions and decimals.
 
 #### 📊 Day 3 Assessment Results
 
@@ -132,17 +135,16 @@ AI-ML-Engineer-90-Days/
 | Fractions & Decimals MCQ test | 10/10 |
 | **Fractions & Decimals total** | **30/30 (100%)** |
 
-**Day 3 Achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of **100%**.
+**Day 3 Achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of 100%.
 
-### ✅ Day 4 — Python For Loops and Pandas Basics
+### ✅ Day 4 — Python, OOP Polymorphism and Pandas
 
 **Python — For Loops**
-- Introduction to `for` loops
-- Understanding the `range()` function
-- Using start, stop, and step parameters
-- Understanding loop counters
-- Iterating through sequences
-- Performing mathematical calculations using loops
+- Introduction to `for` loops.
+- Understanding the `range()` function.
+- Start, stop, and step parameters.
+- Loop counters and iteration.
+- Mathematical calculations using loops.
 
 **Practical Coding Programs**
 1. Print numbers from 1 to n.
@@ -152,15 +154,34 @@ AI-ML-Engineer-90-Days/
 5. Print odd numbers within a given range.
 6. Calculate squares of numbers.
 
+**OOP — Polymorphism**
+
+- Introduction to polymorphism (many forms).
+- Method overriding.
+- Polymorphism using inheritance.
+- Duck typing in Python.
+- Method overloading using default arguments and `*args`.
+- Operator overloading.
+- Magic methods (dunder methods): `__add__()`, `__sub__()`, `__mul__()`, and `__eq__()`.
+
+**Practical OOP Examples**
+- Animal classes: Dog, Cat, and Cow.
+- Method overriding using parent and child classes.
+- Polymorphism using inheritance.
+- Duck typing using Car, Bike, and Robot.
+- Calculator using default arguments and `*args`.
+- Operator overloading using a Student class.
+- Polymorphism using Circle, Rectangle, and Square area methods.
+
 **AI/ML — Pandas Basics**
-- Introduction to Pandas
-- Creating Series and DataFrames
-- Reading and writing CSV files
-- Exploring datasets using `head()`, `tail()`, `info()`, and `describe()`
-- Understanding dataset shape, columns, and data types
-- Selecting individual and multiple columns
-- Filtering rows using single and multiple conditions
-- Sorting data using `sort_values()`
+- Introduction to Pandas.
+- Creating Series and DataFrames.
+- Reading and writing CSV files.
+- Exploring datasets using `head()`, `tail()`, `info()`, and `describe()`.
+- Understanding dataset shape, columns, and data types.
+- Selecting individual and multiple columns.
+- Filtering rows using single and multiple conditions.
+- Sorting data using `sort_values()`.
 
 **Practical Data Analysis**
 - Created a student dataset using a Python dictionary.
@@ -173,13 +194,15 @@ AI-ML-Engineer-90-Days/
 
 | Assessment | Score |
 |---|---:|
-| Python for-loop tracing test | 10/10 (100%) |
-| Pandas Basics assessment | 9/10 (90%) |
+| Python For Loops Test | 10/10 (100%) |
+| Pandas Basics Assessment | 9/10 (90%) |
+| OOP Polymorphism | Concepts and practical examples completed |
 
-**Day 4 Achievement:** Practiced Python `for` loops and learned fundamental Pandas operations for creating, exploring, filtering, and sorting structured datasets.
+**Day 4 Achievement:** Practiced Python loops, explored OOP polymorphism through practical examples, and learned Pandas operations for creating, exploring, filtering, and sorting structured datasets.
 
 **Day 4 Notebooks:**
 - `Day_04_For_Loops.ipynb`
+- `Day_04_oops.ipynb`
 - `Day_4_Pandas_Basics.ipynb`
 
 ---
@@ -187,6 +210,7 @@ AI-ML-Engineer-90-Days/
 ## 🛠️ Technologies and Tools
 
 - **Programming:** Python
+- **Object-Oriented Programming:** OOP
 - **Numerical Computing:** NumPy
 - **Data Analysis:** Pandas
 - **Machine Learning:** Scikit-learn
@@ -194,6 +218,8 @@ AI-ML-Engineer-90-Days/
 - **Development:** Google Colab, Jupyter Notebook
 - **Version Control:** Git and GitHub
 - **Future Learning:** NLP, Generative AI, LLMs, RAG, APIs, and deployment
+
+---
 
 ## 🧠 My Daily Learning Approach
 
@@ -206,6 +232,8 @@ AI-ML-Engineer-90-Days/
 7. Push my daily progress to GitHub.
 8. Review mistakes and revise important concepts.
 
+---
+
 ## 🏆 My Goals
 
 By the end of this journey, I aim to:
@@ -217,6 +245,8 @@ By the end of this journey, I aim to:
 - Gain experience with model evaluation, APIs, and deployment.
 - Create a portfolio demonstrating consistent learning and hands-on practice.
 - Prepare for entry-level AI/ML Engineer opportunities.
+
+---
 
 ## 🌱 My Commitment
 
