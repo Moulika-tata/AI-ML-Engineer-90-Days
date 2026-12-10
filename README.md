@@ -70,6 +70,10 @@ AI-ML-Engineer-90-Days/
 │   ├── Day_4_Pandas_Basics.ipynb
 │   └── README.md
 │
+├── Day-05/
+│   ├── Day_05_whileloops.ipynb
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -119,10 +123,9 @@ AI-ML-Engineer-90-Days/
 **Aptitude — Fractions and Decimals**
 - Proper, improper, and mixed fractions.
 - Simplifying fractions using HCF.
-- Addition, subtraction, multiplication, and division of fractions.
+- Fraction operations.
 - Converting fractions to decimals and decimals to fractions.
-- Recurring decimals.
-- Solving aptitude questions involving fractions and decimals.
+- Recurring decimals and aptitude problems.
 
 #### 📊 Day 3 Assessment Results
 
@@ -131,129 +134,8 @@ AI-ML-Engineer-90-Days/
 | Python revision test | 9/10 |
 | Python final MCQ test | 15/15 (100%) |
 | NumPy timed assessment | 9/10 (90%) |
-| Fractions & Decimals practice questions | 20/20 |
+| Fractions & Decimals practice | 20/20 |
 | Fractions & Decimals MCQ test | 10/10 |
 | **Fractions & Decimals total** | **30/30 (100%)** |
 
-**Day 3 Achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score of 100%.
-
-### ✅ Day 4 — Python, OOP Polymorphism and Pandas
-
-**Python — For Loops**
-- Introduction to `for` loops.
-- Understanding the `range()` function.
-- Start, stop, and step parameters.
-- Loop counters and iteration.
-- Mathematical calculations using loops.
-
-**Practical Coding Programs**
-1. Print numbers from 1 to n.
-2. Calculate the sum of numbers from 1 to n.
-3. Generate a multiplication table.
-4. Print even numbers within a given range.
-5. Print odd numbers within a given range.
-6. Calculate squares of numbers.
-
-**OOP — Polymorphism**
-
-- Introduction to polymorphism (many forms).
-- Method overriding.
-- Polymorphism using inheritance.
-- Duck typing in Python.
-- Method overloading using default arguments and `*args`.
-- Operator overloading.
-- Magic methods (dunder methods): `__add__()`, `__sub__()`, `__mul__()`, and `__eq__()`.
-
-**Practical OOP Examples**
-- Animal classes: Dog, Cat, and Cow.
-- Method overriding using parent and child classes.
-- Polymorphism using inheritance.
-- Duck typing using Car, Bike, and Robot.
-- Calculator using default arguments and `*args`.
-- Operator overloading using a Student class.
-- Polymorphism using Circle, Rectangle, and Square area methods.
-
-**AI/ML — Pandas Basics**
-- Introduction to Pandas.
-- Creating Series and DataFrames.
-- Reading and writing CSV files.
-- Exploring datasets using `head()`, `tail()`, `info()`, and `describe()`.
-- Understanding dataset shape, columns, and data types.
-- Selecting individual and multiple columns.
-- Filtering rows using single and multiple conditions.
-- Sorting data using `sort_values()`.
-
-**Practical Data Analysis**
-- Created a student dataset using a Python dictionary.
-- Converted the dataset into a Pandas DataFrame.
-- Saved and loaded CSV files.
-- Selected columns and filtered student records.
-- Sorted student marks in ascending and descending order.
-
-#### 📊 Day 4 Assessment Results
-
-| Assessment | Score |
-|---|---:|
-| Python For Loops Test | 10/10 (100%) |
-| Pandas Basics Assessment | 9/10 (90%) |
-| OOP Polymorphism | Concepts and practical examples completed |
-
-**Day 4 Achievement:** Practiced Python loops, explored OOP polymorphism through practical examples, and learned Pandas operations for creating, exploring, filtering, and sorting structured datasets.
-
-**Day 4 Notebooks:**
-- `Day_04_For_Loops.ipynb`
-- `Day_04_oops.ipynb`
-- `Day_4_Pandas_Basics.ipynb`
-
----
-
-## 🛠️ Technologies and Tools
-
-- **Programming:** Python
-- **Object-Oriented Programming:** OOP
-- **Numerical Computing:** NumPy
-- **Data Analysis:** Pandas
-- **Machine Learning:** Scikit-learn
-- **Deep Learning:** PyTorch, TensorFlow
-- **Development:** Google Colab, Jupyter Notebook
-- **Version Control:** Git and GitHub
-- **Future Learning:** NLP, Generative AI, LLMs, RAG, APIs, and deployment
-
----
-
-## 🧠 My Daily Learning Approach
-
-1. Learn concepts and understand the fundamentals.
-2. Practice through coding examples.
-3. Solve programming, DSA, and aptitude questions.
-4. Explain concepts in my own words.
-5. Complete revision tests and assessments.
-6. Document my learning in Jupyter notebooks.
-7. Push my daily progress to GitHub.
-8. Review mistakes and revise important concepts.
-
----
-
-## 🏆 My Goals
-
-By the end of this journey, I aim to:
-
-- Develop strong Python and problem-solving skills.
-- Understand core Machine Learning and Deep Learning concepts.
-- Work confidently with numerical computing and data analysis libraries.
-- Build practical AI and Generative AI applications.
-- Gain experience with model evaluation, APIs, and deployment.
-- Create a portfolio demonstrating consistent learning and hands-on practice.
-- Prepare for entry-level AI/ML Engineer opportunities.
-
----
-
-## 🌱 My Commitment
-
-I believe consistent learning, regular practice, and hands-on implementation are essential to becoming a better engineer.
-
-This repository is my record of progress, challenges, assessments, and the skills I develop throughout the 90-day journey.
-
-**Learn every day. Code every day. Keep improving.** 🚀
-
-⭐ Thank you for visiting my 90-Day AI/ML Engineer Learning Journey!
+**Day 3 Achievement:**
