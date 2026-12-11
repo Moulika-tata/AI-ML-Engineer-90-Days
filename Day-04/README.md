@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-On Day 4 of my **90-Day AI/ML Engineer Learning Journey**, I focused on three important areas:
+On Day 4 of my **AI/ML Engineer Learning Journey**, I focused on three important areas:
 
 1. Python programming — For Loops
 2. Object-Oriented Programming — Polymorphism
