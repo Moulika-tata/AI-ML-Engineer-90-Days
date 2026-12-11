@@ -2,7 +2,7 @@
 
 ## 🎯 Learning Objectives
 
-On Day 05 of my 90-Day AI/ML Engineer Journey, I focused on strengthening my Python programming skills and learning practical data-cleaning techniques using Pandas.
+On Day 05 of my  AI/ML Engineer Journey, I focused on strengthening my Python programming skills and learning practical data-cleaning techniques using Pandas.
 
 Today's learning was divided into two parts:
 
@@ -131,7 +131,7 @@ Completed five practical tasks:
 
 **Completed — Python While Loops & Pandas Data Cleaning** ✅
 
-Continuing my 90-Day AI/ML Engineer Journey by building strong Python programming and data analysis foundations.
+Continuing my  AI/ML Engineer Journey by building strong Python programming and data analysis foundations.
 
 **Learn. Practice. Build. Repeat!** 💡
 
