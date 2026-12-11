@@ -1,4 +1,4 @@
-# 📗 Day 02 — AI/ML Engineer 90-Day Journey
+# 📗 Day 02 — AI/ML Engineer  Journey
 
 ## 🎯 Day 02 Goal
 
