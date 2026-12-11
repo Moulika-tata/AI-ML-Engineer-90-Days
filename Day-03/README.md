@@ -102,7 +102,7 @@ I strengthened my understanding of fraction operations, simplification, decimal 
 - Continue Python and OOP revision.
 - Practice more NumPy problems.
 - Revise aptitude concepts regularly.
-- Continue progressing through my 90-day AI/ML Engineer learning roadmap.
+- Continue progressing through my  AI/ML Engineer learning roadmap.
 
 **Day 3 completed — learning, practicing, and improving one step at a time!** 💪
 
