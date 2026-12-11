@@ -1,4 +1,4 @@
-# 📘 Day 01 — AI/ML Engineer 90-Day Journey
+# 📘 Day 01 — AI/ML Engineer  Journey
 
 ## 🎯 Learning Objectives
 
