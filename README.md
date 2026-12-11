@@ -1,40 +1,208 @@
-# 🚀 AI/ML Engineer — 90-Day Journey
+# 🚀 90 Days of AI/ML Engineer Journey
 
-Welcome to my **90-Day AI/ML Engineer Learning Journey!**
+Welcome to my **90-Day AI/ML Engineer Journey!**
 
-This repository documents my daily learning, coding practice, aptitude preparation, assessments, and progress as I build my skills toward becoming an AI/ML Engineer.
+I created this repository to document my daily learning, coding practice, problem-solving, projects, and progress toward becoming an **AI/ML Engineer**.
 
-My goal is to strengthen my programming fundamentals, understand core AI/ML concepts, solve problems consistently, and build practical AI applications.
+My goal is to build strong foundations in Python, Data Structures and Algorithms, Mathematics, Machine Learning, Deep Learning, NLP, Generative AI, and AI Engineering through consistent hands-on practice.
 
----
-
-## 🎯 Learning Objectives
-
-- Strengthen Python programming and Object-Oriented Programming (OOP).
-- Practice Data Structures and Algorithms (DSA).
-- Improve aptitude, numerical ability, and logical reasoning.
-- Learn mathematics and statistics for Machine Learning.
-- Develop data analysis skills using NumPy and Pandas.
-- Understand Machine Learning and Deep Learning algorithms.
-- Explore NLP, Computer Vision, Generative AI, and Large Language Models.
-- Build practical AI applications and projects.
-- Learn APIs, deployment, and basic MLOps.
-- Improve technical communication and interview preparation.
+This repository will serve as my learning journal and practical portfolio.
 
 ---
 
-## 📅 90-Day Learning Roadmap
+## 🎯 My Goal
 
-| Phase | Days | Focus Areas |
+Become a skilled AI/ML Engineer by developing:
+
+- Strong Python programming skills.
+- Problem-solving and DSA fundamentals.
+- Mathematical foundations for Machine Learning.
+- Practical knowledge of Machine Learning and Deep Learning.
+- NLP, Transformers, and Generative AI skills.
+- LLM, RAG, and AI Agent development experience.
+- End-to-end AI application development and deployment skills.
+
+## 🗺️ 90-Day Learning Roadmap
+
+| Phase | Days | Focus Area |
 |---|---|---|
-| Phase 1 | 1–15 | Python, OOP, DSA fundamentals, aptitude, AI/ML basics |
-| Phase 2 | 16–30 | Advanced Python, NumPy, Pandas, statistics, data analysis |
-| Phase 3 | 31–45 | Machine Learning algorithms, model training, evaluation |
-| Phase 4 | 46–60 | Deep Learning, neural networks, NLP, Computer Vision |
-| Phase 5 | 61–75 | Generative AI, LLMs, prompt engineering, RAG, AI agents |
-| Phase 6 | 76–90 | End-to-end projects, deployment, revision, interview preparation |
+| Phase 1 | 01–07 | Python Basics, OOP & Review |
+| Phase 2 | 08–14 | DSA & Python Problem Solving |
+| Phase 3 | 15–21 | Mathematics & Data Analysis |
+| Phase 4 | 22–30 | Machine Learning Fundamentals |
+| Phase 5 | 31–40 | Advanced Machine Learning |
+| Phase 6 | 41–50 | Deep Learning |
+| Phase 7 | 51–60 | NLP & Transformers |
+| Phase 8 | 61–70 | Generative AI & LLMs |
+| Phase 9 | 71–80 | AI Engineering & Deployment |
+| Phase 10 | 81–90 | End-to-End Projects & Interview Preparation |
 
-*This is my planned roadmap. I may adjust topics and timelines as I progress.*
+---
+
+## 📚 Detailed Learning Plan
+
+### 🐍 Phase 1: Python Basics, OOP & Review (Days 01–07)
+
+Build a strong foundation in Python programming.
+
+Topics:
+- Python introduction and fundamentals.
+- Variables and data types.
+- Operators and expressions.
+- Conditional statements.
+- For loops and while loops.
+- Functions and basic problem-solving.
+- Object-Oriented Programming.
+- NumPy fundamentals.
+- Pandas basics and data cleaning.
+
+### 🧠 Phase 2: DSA & Python Problem Solving (Days 08–14)
+
+Improve logical thinking and coding skills.
+
+Topics:
+- Time and space complexity.
+- Arrays and strings.
+- Lists, tuples, sets, and dictionaries.
+- Searching algorithms.
+- Sorting algorithms.
+- Recursion.
+- Two pointers.
+- Sliding window.
+- Basic problem-solving patterns.
+
+### 📐 Phase 3: Mathematics & Data Analysis (Days 15–21)
+
+Understand the mathematics and statistics required for AI/ML.
+
+Topics:
+- Linear algebra fundamentals.
+- Vectors and matrices.
+- Probability.
+- Descriptive statistics.
+- Mean, median, and mode.
+- Variance and standard deviation.
+- Correlation and covariance.
+- Data visualization.
+- Exploratory Data Analysis (EDA).
+
+### 🤖 Phase 4: Machine Learning Fundamentals (Days 22–30)
+
+Learn the foundations of Machine Learning and model development.
+
+Topics:
+- Introduction to Machine Learning.
+- Supervised and unsupervised learning.
+- Linear Regression.
+- Logistic Regression.
+- K-Nearest Neighbors.
+- Decision Trees.
+- Train-test split.
+- Feature scaling.
+- Model evaluation metrics.
+- Scikit-learn fundamentals.
+
+### ⚙️ Phase 5: Advanced Machine Learning (Days 31–40)
+
+Develop practical skills with advanced ML algorithms.
+
+Topics:
+- Random Forest.
+- Support Vector Machines.
+- Naive Bayes.
+- Gradient Boosting.
+- Ensemble learning.
+- Hyperparameter tuning.
+- Cross-validation.
+- Feature engineering.
+- Feature selection.
+- Model optimization.
+- Practical ML projects.
+
+### 🧬 Phase 6: Deep Learning (Days 41–50)
+
+Understand neural networks and deep learning architectures.
+
+Topics:
+- Introduction to Deep Learning.
+- Artificial Neural Networks.
+- Perceptrons.
+- Activation functions.
+- Forward propagation.
+- Backpropagation.
+- Loss functions.
+- Optimizers.
+- TensorFlow and Keras.
+- PyTorch fundamentals.
+- CNN fundamentals.
+
+### 📝 Phase 7: NLP & Transformers (Days 51–60)
+
+Learn how machines process and understand human language.
+
+Topics:
+- Introduction to NLP.
+- Text preprocessing.
+- Tokenization.
+- Stop-word removal.
+- Stemming and lemmatization.
+- Bag of Words.
+- TF-IDF.
+- Word embeddings.
+- RNN and LSTM fundamentals.
+- Attention mechanism.
+- Transformer architecture.
+- Hugging Face Transformers.
+
+### ✨ Phase 8: Generative AI & LLMs (Days 61–70)
+
+Explore modern Generative AI technologies.
+
+Topics:
+- Introduction to Generative AI.
+- Large Language Models (LLMs).
+- Prompt Engineering.
+- LLM APIs.
+- Embeddings.
+- Vector databases.
+- Semantic search.
+- Retrieval-Augmented Generation (RAG).
+- LangChain fundamentals.
+- LangGraph fundamentals.
+- Building LLM-powered applications.
+
+### 🏗️ Phase 9: AI Engineering & Deployment (Days 71–80)
+
+Learn to develop and deploy practical AI applications.
+
+Topics:
+- AI application architecture.
+- FastAPI.
+- REST APIs.
+- Database integration.
+- ChromaDB and FAISS.
+- RAG application development.
+- AI Agents and workflows.
+- Streamlit applications.
+- Git and GitHub workflows.
+- Docker fundamentals.
+- Deployment and MLOps basics.
+
+### 🚀 Phase 10: End-to-End Projects & Interview Preparation (Days 81–90)
+
+Apply everything learned by building practical projects.
+
+Activities:
+- Build end-to-end Machine Learning projects.
+- Develop a Generative AI application.
+- Build an LLM/RAG-based project.
+- Create APIs for AI applications.
+- Deploy completed projects.
+- Improve GitHub portfolio.
+- Revise Python and DSA.
+- Revise Machine Learning and Deep Learning.
+- Practice SQL and technical interview questions.
+- Prepare project explanations and resume.
 
 ---
 
@@ -44,241 +212,207 @@ My goal is to strengthen my programming fundamentals, understand core AI/ML conc
 AI-ML-Engineer-90-Days/
 │
 ├── Day-01/
-│   ├── Day_01_AI_ML_Basics.ipynb
-│   ├── Day_01_Number_System.ipynb
-│   ├── Day_01_OOP_Foundations.ipynb
-│   ├── Day_01_Python_Basics.ipynb
-│   └── README.md
-│
 ├── Day-02/
-│   ├── Day2_Encapsulation.ipynb
-│   ├── Day_02_HCF_LCM.ipynb
-│   ├── Day_02_NumPy_Basics.ipynb
-│   ├── Day_02_Python_Operators_.ipynb
-│   └── README.md
-│
 ├── Day-03/
-│   ├── Day_03_NumPy_Practice.ipynb
-│   ├── Day_03_python.ipynb
-│   ├── Day_3_inheritance.ipynb
-│   ├── Day_03_Fractions_and_Decimals.ipynb
-│   └── README.md
-│
 ├── Day-04/
-│   ├── Day_04_For_Loops.ipynb
-│   ├── Day_04_oops.ipynb
-│   ├── Day_4_Pandas_Basics.ipynb
-│   └── README.md
-│
 ├── Day-05/
-│   ├── Day_05_whileloops.ipynb
-│   └── README.md
+├── Day-06/
+├── Day-07/
+│
+├── Day-08/
+├── Day-09/
+├── ...
+├── Day-89/
+├── Day-90/
 │
 └── README.md
 ```
 
----
+Each daily folder will contain relevant learning materials, such as:
 
-## 📈 Daily Learning Progress
-
-### ✅ Day 1 — Foundations
-
-**Topics Covered:**
-- Introduction to Artificial Intelligence and Machine Learning.
-- Python basics and programming logic.
-- Object-Oriented Programming foundations.
-- Number system and aptitude.
-
-**Focus:** Building a strong foundation in programming and understanding AI/ML concepts.
-
-### ✅ Day 2 — Python, NumPy, OOP and Aptitude
-
-**Topics Covered:**
-- Python operators.
-- NumPy fundamentals.
-- OOP encapsulation.
-- HCF and LCM aptitude problems.
-
-**Focus:** Understanding Python operations, numerical computing, encapsulation, and basic aptitude techniques.
-
-### ✅ Day 3 — Python, NumPy, OOP Inheritance and Aptitude
-
-**Python — Control Flow**
-- `if`, `elif`, `else`, nested conditions, and Boolean logic.
-- Even/odd, positive/negative, largest of three, grade calculator, leap year, and voting eligibility.
-- `for`, `while`, `range()`, `break`, and `continue`.
-
-**NumPy — Numerical Computing**
-- Broadcasting and vectorized operations.
-- Aggregation functions.
-- Understanding `axis=0` and `axis=1`.
-- Array slicing and Boolean filtering.
-- Random data generation and reshaping.
-
-**OOP — Inheritance**
-- Parent and child classes.
-- Method reuse and inheritance.
-- Practice examples using `Animal`, `Dog`, `Cat`, `Employee`, and `Developer`.
-
-**Aptitude — Fractions and Decimals**
-- Proper, improper, and mixed fractions.
-- Simplifying fractions using HCF.
-- Fraction operations.
-- Converting fractions to decimals and decimals to fractions.
-- Recurring decimals and aptitude problems.
-
-#### 📊 Day 3 Assessment Results
-
-| Assessment | Score |
-|---|---:|
-| Python revision test | 9/10 |
-| Python final MCQ test | 15/15 (100%) |
-| NumPy timed assessment | 9/10 (90%) |
-| Fractions & Decimals practice | 20/20 |
-| Fractions & Decimals MCQ test | 10/10 |
-| **Fractions & Decimals total** | **30/30 (100%)** |
-
-**Day 3 Achievement:** Completed Fractions & Decimals practice and the MCQ test with a perfect score.
-
-### ✅ Day 4 — Python For Loops, OOP Polymorphism and Pandas
-
-**Python — For Loops**
-- Introduction to `for` loops.
-- Understanding the `range()` function.
-- Start, stop, and step parameters.
-- Loop counters and iteration.
-- Mathematical calculations using loops.
-
-**Practical Coding**
-1. Print numbers from 1 to n.
-2. Calculate the sum of numbers from 1 to n.
-3. Generate multiplication tables.
-4. Print even and odd numbers.
-5. Calculate squares of numbers.
-
-**OOP — Polymorphism**
-- Method overriding.
-- Polymorphism using inheritance.
-- Duck typing.
-- Method overloading using default arguments and `*args`.
-- Operator overloading.
-- Magic methods: `__add__()`, `__sub__()`, `__mul__()`, and `__eq__()`.
-
-**AI/ML — Pandas Basics**
-- Creating Series and DataFrames.
-- Reading and writing CSV files.
-- Exploring datasets using `head()`, `tail()`, `info()`, and `describe()`.
-- Selecting columns and filtering rows.
-- Sorting data using `sort_values()`.
-
-#### 📊 Day 4 Assessment Results
-
-| Assessment | Score |
-|---|---:|
-| Python For Loops Test | 10/10 (100%) |
-| Pandas Basics Assessment | 9/10 (90%) |
-| OOP Polymorphism | Concepts and practical examples completed |
-
-**Day 4 Achievement:** Practiced Python loops, explored OOP polymorphism through practical examples, and learned Pandas operations for data analysis.
-
-**Day 4 Notebooks:**
-- `Day_04_For_Loops.ipynb`
-- `Day_04_oops.ipynb`
-- `Day_4_Pandas_Basics.ipynb`
-
-### ✅ Day 5 — Python While Loops
-
-**Python — While Loop Fundamentals**
-- Understanding while loop syntax and execution.
-- Counter updates using `+=`, `-=`, and `*=`.
-- Infinite loops and how to prevent them.
-- `break` and `continue` statements.
-- Using loops for repeated calculations.
-
-**Main Coding Practice**
-1. Calculate the factorial of a number.
-2. Count the number of digits.
-3. Reverse a number.
-4. Calculate the sum of digits.
-5. Create a menu-driven program.
-
-**Additional Coding Assessment**
-1. Find the sum of numbers from 1 to 10.
-2. Print the multiplication table of 5.
-3. Print even numbers from 1 to 20.
-4. Find the largest digit in a number.
-5. Check whether a number is a palindrome.
-
-**Code Tracing Practice**
-- Accumulator variables.
-- `continue` statement.
-- Sum of digits.
-- Counter decrement.
-- Multiplication accumulator.
-
-#### 📊 Day 5 Progress
-
-| Activity | Completed |
-|---|---:|
-| Main coding practice | 5 problems |
-| Additional coding assessment | 5 questions |
-| Code tracing assessment | 5 questions |
-| Final revision | Completed |
-
-**Day 5 Achievement:** Strengthened Python loop logic and problem-solving skills through number-based programs, loop control statements, and code-tracing exercises.
-
-**Day 5 Notebook:**
-- `Day_05_whileloops.ipynb`
+- README.md — Daily learning summary.
+- Jupyter Notebook (.ipynb) — Practical coding exercises.
+- Python files (.py) — Programming practice.
+- Projects and additional resources when applicable.
 
 ---
 
-## 🛠️ Technologies and Tools
+## 📈 Daily Learning Workflow
 
-- **Programming:** Python
-- **Object-Oriented Programming:** OOP
-- **Numerical Computing:** NumPy
-- **Data Analysis:** Pandas
-- **Machine Learning:** Scikit-learn
-- **Deep Learning:** PyTorch, TensorFlow
-- **Development:** Google Colab, Jupyter Notebook
-- **Version Control:** Git and GitHub
-- **Future Learning:** NLP, Generative AI, LLMs, RAG, APIs, and deployment
+I follow this learning process every day:
 
----
-
-## 🧠 My Daily Learning Approach
-
-1. Learn concepts and understand the fundamentals.
-2. Practice through coding examples.
-3. Solve programming, DSA, and aptitude questions.
-4. Explain concepts in my own words.
-5. Complete revision tests and assessments.
-6. Document my learning in Jupyter notebooks.
-7. Push my daily progress to GitHub.
-8. Review mistakes and revise important concepts.
+1. **Learn** — Understand the concepts.
+2. **Understand** — Study the logic and fundamentals.
+3. **Code** — Implement concepts using Python.
+4. **Practice** — Solve coding problems and exercises.
+5. **Build** — Apply knowledge through practical tasks and projects.
+6. **Document** — Write daily learning notes.
+7. **Push** — Upload my work to GitHub.
 
 ---
 
-## 🏆 My Goals
+## 🛠️ Technologies & Tools
 
-By the end of this journey, I aim to:
-
-- Develop strong Python and problem-solving skills.
-- Understand core Machine Learning and Deep Learning concepts.
-- Work confidently with numerical computing and data analysis libraries.
-- Build practical AI and Generative AI applications.
-- Gain experience with model evaluation, APIs, and deployment.
-- Create a portfolio demonstrating consistent learning and hands-on practice.
-- Prepare for entry-level AI/ML Engineer opportunities.
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Database | SQL, MySQL |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow, Keras, PyTorch |
+| NLP | NLTK, Hugging Face |
+| Generative AI | LLMs, Prompt Engineering |
+| AI Frameworks | LangChain, LangGraph |
+| Vector Databases | FAISS, ChromaDB |
+| Backend | FastAPI |
+| Application Development | Streamlit |
+| Version Control | Git, GitHub |
+| Deployment | Docker, Cloud Platforms |
 
 ---
 
-## 🌱 My Commitment
+## 📊 My 90-Day Progress Tracker
 
-I believe consistent learning, regular practice, and hands-on implementation are essential to becoming a better engineer.
+| Progress | Status |
+|---|---|
+| Days 01–05 | Completed |
+| Days 06–90 | Upcoming |
 
-This repository is my record of progress, challenges, assessments, and the skills I develop throughout the 90-day journey.
+**Overall progress: 5/90 days completed.**
 
-**Learn every day. Code every day. Keep improving.** 🚀
+<details>
+<summary>Daily Progress Checklist</summary>
 
-⭐ Thank you for visiting my 90-Day AI/ML Engineer Learning Journey!
+- [x] Day 01
+- [x] Day 02
+- [x] Day 03
+- [x] Day 04
+- [x] Day 05
+- [ ] Day 06
+- [ ] Day 07
+- [ ] Day 08
+- [ ] Day 09
+- [ ] Day 10
+- [ ] Day 11
+- [ ] Day 12
+- [ ] Day 13
+- [ ] Day 14
+- [ ] Day 15
+- [ ] Day 16
+- [ ] Day 17
+- [ ] Day 18
+- [ ] Day 19
+- [ ] Day 20
+- [ ] Day 21
+- [ ] Day 22
+- [ ] Day 23
+- [ ] Day 24
+- [ ] Day 25
+- [ ] Day 26
+- [ ] Day 27
+- [ ] Day 28
+- [ ] Day 29
+- [ ] Day 30
+- [ ] Day 31
+- [ ] Day 32
+- [ ] Day 33
+- [ ] Day 34
+- [ ] Day 35
+- [ ] Day 36
+- [ ] Day 37
+- [ ] Day 38
+- [ ] Day 39
+- [ ] Day 40
+- [ ] Day 41
+- [ ] Day 42
+- [ ] Day 43
+- [ ] Day 44
+- [ ] Day 45
+- [ ] Day 46
+- [ ] Day 47
+- [ ] Day 48
+- [ ] Day 49
+- [ ] Day 50
+- [ ] Day 51
+- [ ] Day 52
+- [ ] Day 53
+- [ ] Day 54
+- [ ] Day 55
+- [ ] Day 56
+- [ ] Day 57
+- [ ] Day 58
+- [ ] Day 59
+- [ ] Day 60
+- [ ] Day 61
+- [ ] Day 62
+- [ ] Day 63
+- [ ] Day 64
+- [ ] Day 65
+- [ ] Day 66
+- [ ] Day 67
+- [ ] Day 68
+- [ ] Day 69
+- [ ] Day 70
+- [ ] Day 71
+- [ ] Day 72
+- [ ] Day 73
+- [ ] Day 74
+- [ ] Day 75
+- [ ] Day 76
+- [ ] Day 77
+- [ ] Day 78
+- [ ] Day 79
+- [ ] Day 80
+- [ ] Day 81
+- [ ] Day 82
+- [ ] Day 83
+- [ ] Day 84
+- [ ] Day 85
+- [ ] Day 86
+- [ ] Day 87
+- [ ] Day 88
+- [ ] Day 89
+- [ ] Day 90
+
+</details>
+
+---
+
+## 🎯 Expected Outcomes
+
+By the end of this 90-day journey, I aim to:
+
+- Write Python code confidently.
+- Solve DSA and problem-solving questions.
+- Understand the mathematics behind Machine Learning.
+- Train, evaluate, and optimize ML models.
+- Build Deep Learning and NLP applications.
+- Develop Generative AI and RAG applications.
+- Create AI-powered applications using APIs.
+- Deploy end-to-end AI projects.
+- Build a strong GitHub portfolio.
+- Prepare for AI/ML Engineer interviews.
+
+---
+
+## 💡 My Learning Philosophy
+
+Consistency is more important than perfection.
+
+I believe in learning by doing, solving real problems, building projects, and documenting progress every day.
+
+This is not just a 90-day coding challenge. It is a commitment to developing practical skills and becoming an AI/ML Engineer.
+
+**90 Days. Consistent Learning. Practical Projects. Continuous Growth.**
+
+Let's build something meaningful! 🚀
+
+---
+
+## 🔗 Connect With Me
+
+- **GitHub:** [Moulika-tata](https://github.com/Moulika-tata)
+- **LinkedIn:** [https://www.linkedin.com/in/tata-moulika077/]
+
+#AI #MachineLearning #Python #DeepLearning #DataScience #GenerativeAI #LLM #RAG #AIEngineer #90DaysOfLearning
